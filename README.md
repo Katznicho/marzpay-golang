@@ -147,6 +147,116 @@ go test -v ./...
 go test -race ./...
 ```
 
+## 🗺️ Roadmap
+
+### Version 1.1.0 (Q1 2024)
+- [ ] **Enhanced API Coverage**
+  - Complete Balance API implementation
+  - Full Transactions API support
+  - Services API for provider management
+  - Phone Verification API integration
+
+- [ ] **Performance Optimizations**
+  - HTTP connection pooling and reuse
+  - Request/response compression
+  - Concurrent request handling
+  - Memory usage optimizations
+
+- [ ] **Advanced Error Handling**
+  - Detailed error codes and messages
+  - Retry mechanisms with exponential backoff
+  - Circuit breaker pattern implementation
+  - Structured error logging
+
+### Version 1.2.0 (Q2 2024)
+- [ ] **Developer Experience**
+  - Fluent API configuration
+  - Enhanced Go modules support
+  - Improved documentation and examples
+  - Code generation for API models
+
+- [ ] **Advanced Features**
+  - Webhook signature verification
+  - Automatic retry with jitter
+  - Request/response middleware
+  - Metrics and telemetry support
+
+- [ ] **Testing & Quality**
+  - Comprehensive unit test coverage
+  - Integration test suite
+  - Performance benchmarking
+  - Security audit and compliance
+
+### Version 2.0.0 (Q3 2024)
+- [ ] **Enterprise Features**
+  - Multi-tenant support
+  - Advanced caching strategies
+  - Rate limiting and throttling
+  - Audit logging and compliance
+
+- [ ] **Cloud Integration**
+  - AWS Lambda support
+  - Google Cloud Functions compatibility
+  - Container orchestration support
+  - Kubernetes deployment guides
+
+- [ ] **Advanced HTTP Features**
+  - HTTP/2 support
+  - Request/response streaming
+  - Advanced timeout handling
+  - Custom transport configuration
+
+### Version 2.1.0 (Q4 2024)
+- [ ] **Mobile & IoT Support**
+  - Mobile-optimized configurations
+  - IoT device integration
+  - Offline capability support
+  - Battery-efficient operations
+
+- [ ] **Analytics & Monitoring**
+  - Transaction analytics
+  - Performance monitoring
+  - Business intelligence integration
+  - Real-time dashboards
+
+### Future Considerations
+- [ ] **Microservices Architecture**
+  - Service mesh integration
+  - Distributed tracing
+  - Circuit breaker patterns
+  - Load balancing strategies
+
+- [ ] **Advanced Security**
+  - OAuth 2.0 integration
+  - JWT token support
+  - Encryption at rest
+  - Security scanning and compliance
+
+- [ ] **Internationalization**
+  - Multi-language support
+  - Localized error messages
+  - Regional compliance features
+  - Currency and locale handling
+
+## Contributing
+
+We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
+
+### Development Setup
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests
+5. Submit a pull request
+
+### Areas for Contribution
+- **API Coverage**: Implement missing API endpoints
+- **Documentation**: Improve examples and guides
+- **Testing**: Add unit and integration tests
+- **Performance**: Optimize HTTP requests and memory usage
+- **Examples**: Create real-world usage examples
+- **Go Modules**: Enhance module structure and dependencies
+
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
